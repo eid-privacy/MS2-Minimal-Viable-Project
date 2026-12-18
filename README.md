@@ -1,5 +1,8 @@
 # MS2 - Minimal Viable Project
 
+> [!WARNING]
+> This repository has been archived. It is read-only and no longer maintained.
+
 > [!NOTE]
 > This report has moved to [eid-privacy/zkp-reports](https://github.com/eid-privacy/zkp-reports/tree/main/ms2-report),
 > where all reports of the project are collected and built.
